@@ -29,6 +29,9 @@
 
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 html, body { overflow-x: hidden; }
+@supports (overflow-x: clip) {
+  html, body { overflow-x: clip; }
+}
 
 body {
   margin: 0;
@@ -38,7 +41,6 @@ body {
   font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
 img { max-width: 100%; height: auto; }
@@ -334,9 +336,7 @@ body.menu-open { overflow: hidden; }
   justify-content: space-between;
   gap: 20px;
   height: var(--header-h);
-  transition: height .3s;
 }
-.site-header.is-scrolled .header-inner { height: 64px; }
 
 .brand {
   display: inline-flex;
@@ -880,9 +880,9 @@ body.menu-open { overflow: hidden; }
 .range-card:hover .ico { transform: translate(2px, -2px); }
 
 .cat-panels { min-width: 0; }
-.cat-panel { animation: fadeUp .45s ease both; }
+.cat-panel { animation: fadeUp .26s ease both; }
 @keyframes fadeUp {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: 0; transform: translateY(6px); }
   to { opacity: 1; transform: none; }
 }
 .cat-figure { position: relative; overflow: hidden; aspect-ratio: 16 / 10.5; background: var(--paper-2); }
@@ -928,16 +928,16 @@ body.menu-open { overflow: hidden; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: saturate(.9) brightness(.82);
-  transition: transform 1s cubic-bezier(.2, .7, .2, 1), filter .5s;
+  transition: transform .55s cubic-bezier(.2, .7, .2, 1);
 }
 .app-media::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(13, 26, 21, .34) 0%, rgba(13, 26, 21, .08) 38%, rgba(13, 26, 21, .9) 100%);
+  background:
+    linear-gradient(180deg, rgba(13, 26, 21, .42) 0%, rgba(13, 26, 21, .16) 38%, rgba(13, 26, 21, .92) 100%);
 }
-.app-card:hover .app-media img { transform: scale(1.05); filter: saturate(1) brightness(.93); }
+.app-card:hover .app-media img { transform: scale(1.04); }
 .app-num {
   position: absolute;
   top: 16px;
@@ -1066,18 +1066,14 @@ body.menu-open { overflow: hidden; }
 .svg-label { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; fill: rgba(244, 240, 230, .84); }
 .svg-dim { font-size: 10px; letter-spacing: .06em; fill: var(--gold-bright); }
 .svg-note { font-size: 8.5px; letter-spacing: .16em; text-transform: uppercase; fill: rgba(244, 240, 230, .45); }
-.layer { transition: opacity .35s ease; opacity: .52; cursor: pointer; }
+.layer { transition: opacity .2s ease; opacity: .52; cursor: pointer; }
 .layer.is-active { opacity: 1; }
 .hotspot-ring { fill: none; stroke: var(--gold-bright); stroke-width: 1.2; opacity: 0; transform-origin: center; transform-box: fill-box; }
-.hotspot-dot { fill: #0e1512; stroke: rgba(244, 240, 230, .55); stroke-width: 1.2; transition: fill .3s, stroke .3s; }
-.hotspot-txt { font-size: 11.5px; font-weight: 500; fill: var(--paper); transition: fill .3s; }
-.layer.is-active .hotspot-ring { opacity: .9; animation: ping 2.4s ease-out infinite; }
+.hotspot-dot { fill: #0e1512; stroke: rgba(244, 240, 230, .55); stroke-width: 1.2; transition: fill .2s, stroke .2s; }
+.hotspot-txt { font-size: 11.5px; font-weight: 500; fill: var(--paper); transition: fill .2s; }
+.layer.is-active .hotspot-ring { opacity: .55; }
 .layer.is-active .hotspot-dot { fill: var(--gold-bright); stroke: var(--gold-bright); }
 .layer.is-active .hotspot-txt { fill: #16211d; }
-@keyframes ping {
-  0% { transform: scale(.82); opacity: .9; }
-  75%, 100% { transform: scale(1.55); opacity: 0; }
-}
 
 /* ============================================================
    07 VALUES (dark)
@@ -1445,25 +1441,16 @@ body.menu-open { overflow: hidden; }
 }
 
 /* ============================================================
-   REVEAL ANIMATIONS
+   REVEAL (content stays visible for smooth scrolling)
    ============================================================ */
-.js .reveal {
-  opacity: 0;
-  transform: translateY(26px);
-  transition:
-    opacity .8s cubic-bezier(.2, .7, .2, 1) var(--d, 0s),
-    transform .8s cubic-bezier(.2, .7, .2, 1) var(--d, 0s);
-}
-.js .reveal.is-visible { opacity: 1; transform: none; }
+.reveal { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .js .reveal { opacity: 1; transform: none; transition: none; }
   .marquee-track,
   .stamp-rotor,
   .scroll-bar,
   .pulse,
-  .hotspot-ring,
   .cat-panel { animation: none !important; }
 }
 
