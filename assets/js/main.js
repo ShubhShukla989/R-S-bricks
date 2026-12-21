@@ -13,6 +13,124 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* ---------------- motion & effects ---------------- */
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  if (!reduceMotion) {
+    document.documentElement.classList.add('motion-ready');
+
+    var progress = document.createElement('div');
+    progress.className = 'scroll-progress';
+    progress.setAttribute('aria-hidden', 'true');
+    progress.appendChild(document.createElement('span'));
+    document.body.appendChild(progress);
+    var progressBar = progress.firstChild;
+
+    var scrollTicking = false;
+    function updateScrollEffects() {
+      var doc = document.documentElement;
+      var max = doc.scrollHeight - window.innerHeight;
+      var y = window.scrollY || doc.scrollTop || 0;
+      var ratio = max > 0 ? Math.min(y / max, 1) : 0;
+      progressBar.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+      if (document.body.classList.contains('home')) {
+        doc.style.setProperty('--hero-shift', Math.min(y * 0.14, 80).toFixed(1) + 'px');
+        doc.style.setProperty('--hero-bg-shift', Math.min(y * 0.09, 60).toFixed(1) + 'px');
+        doc.style.setProperty('--hero-fade', Math.max(1 - y / 760, 0.12).toFixed(3));
+      }
+      scrollTicking = false;
+    }
+    function onMotionScroll() {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      window.requestAnimationFrame(updateScrollEffects);
+    }
+    window.addEventListener('scroll', onMotionScroll, { passive: true });
+    window.addEventListener('resize', onMotionScroll, { passive: true });
+    updateScrollEffects();
+
+    var motionItems = [];
+    [
+      ['.stats li', 90],
+      ['.contact-list li', 60],
+      ['.direct-list li', 60]
+    ].forEach(function (group) {
+      $$(group[0]).forEach(function (el, i) {
+        el.classList.add('motion-item');
+        el.style.setProperty('--md', (Math.min(i, 6) * group[1]) + 'ms');
+        motionItems.push(el);
+      });
+    });
+
+    $$('.footer-brand, .footer-cols .footer-col, .footer-bottom').forEach(function (el, i) {
+      el.classList.add('motion-item');
+      el.style.setProperty('--md', (i * 80) + 'ms');
+      motionItems.push(el);
+    });
+
+    function countUp(el) {
+      var node = null;
+      for (var i = 0; i < el.childNodes.length; i++) {
+        if (el.childNodes[i].nodeType === 3 && el.childNodes[i].nodeValue.trim()) {
+          node = el.childNodes[i];
+          break;
+        }
+      }
+      if (!node) return;
+      var raw = node.nodeValue.trim();
+      if (!/^\d{1,2}$/.test(raw)) return;
+      var target = parseInt(raw, 10);
+      var padded = raw.length > 1 && raw.charAt(0) === '0';
+      var started = null;
+      var duration = 1100;
+      function step(now) {
+        if (started === null) started = now;
+        var p = Math.min((now - started) / duration, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        var value = Math.round(target * eased);
+        node.nodeValue = padded ? ('0' + value).slice(-2) : String(value);
+        if (p < 1) window.requestAnimationFrame(step);
+      }
+      window.requestAnimationFrame(step);
+    }
+
+    var observed = $$('.reveal, .section-head, .footer-giant').concat(motionItems);
+    if ('IntersectionObserver' in window) {
+      var revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+      observed.forEach(function (el) { revealObserver.observe(el); });
+    } else {
+      observed.forEach(function (el) { el.classList.add('is-visible'); });
+    }
+
+    var stats = $('.stats');
+    if (stats && 'IntersectionObserver' in window) {
+      var counted = false;
+      var statsObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting || counted) return;
+          counted = true;
+          $$('.stat-num', stats).forEach(function (num) { countUp(num); });
+          statsObserver.disconnect();
+        });
+      }, { threshold: 0.45 });
+      statsObserver.observe(stats);
+    }
+
+    $$('.section--dark, .cta-band, .site-footer').forEach(function (section) {
+      section.addEventListener('pointermove', function (e) {
+        var rect = section.getBoundingClientRect();
+        section.style.setProperty('--mx', ((e.clientX - rect.left) / rect.width * 100).toFixed(1) + '%');
+        section.style.setProperty('--my', ((e.clientY - rect.top) / rect.height * 100).toFixed(1) + '%');
+      }, { passive: true });
+    });
+  }
+
   /* ---------------- mobile menu ---------------- */
   var menuBtn = $('#menu-btn');
   var mobileMenu = $('#mobile-menu');
@@ -94,6 +212,10 @@
   if (catTabs.length) {
     catTabs.forEach(function (tab, i) {
       tab.addEventListener('click', function () { selectCategory(tab.dataset.cat); });
+      tab.addEventListener('pointerenter', function (e) {
+        if (e.pointerType === 'touch') return;
+        selectCategory(tab.dataset.cat);
+      });
       tab.addEventListener('keydown', function (e) {
         var next = null;
         if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % catTabs.length;
@@ -113,7 +235,7 @@
     a: {
       eyebrow: 'Layer A — Surface',
       title: 'Paver Block',
-      desc: 'The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Heavy-duty options run 60, 80 and 100 mm thick.'
+      desc: 'The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Paver blocks are available in 60 mm and 80 mm thickness.'
     },
     b: {
       eyebrow: 'Layer B — Setting',
