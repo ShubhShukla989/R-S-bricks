@@ -16,6 +16,18 @@
   /* ---------------- motion & effects ---------------- */
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  /* ---------------- hero background slideshow ---------------- */
+  var heroSlides = $$('.home-hero-slide');
+  if (heroSlides.length > 1 && !reduceMotion) {
+    var heroSlideIndex = 0;
+    window.setInterval(function () {
+      if (document.hidden) return;
+      heroSlides[heroSlideIndex].classList.remove('is-active');
+      heroSlideIndex = (heroSlideIndex + 1) % heroSlides.length;
+      heroSlides[heroSlideIndex].classList.add('is-active');
+    }, 5500);
+  }
+
   if (!reduceMotion) {
     document.documentElement.classList.add('motion-ready');
 
@@ -440,4 +452,36 @@
       if (!win) window.location.href = url;
     });
   }
+
+  /* ---------------- hide SociableKIT widget branding ---------------- */
+  function hideSkBranding() {
+    $$('.sk-instagram-feed').forEach(function (feed) {
+      var roots = [feed];
+      if (feed.shadowRoot) roots.push(feed.shadowRoot);
+      roots.forEach(function (root) {
+        $$('.sk_branding', root).forEach(function (el) {
+          if (el.style.getPropertyValue('display') !== 'none' || el.style.getPropertyPriority('display') !== 'important') {
+            el.style.setProperty('display', 'none', 'important');
+          }
+          if (el.getAttribute('aria-hidden') !== 'true') el.setAttribute('aria-hidden', 'true');
+        });
+      });
+      if (feed.shadowRoot && !feed.shadowRoot.__rsBrandWatch) {
+        feed.shadowRoot.__rsBrandWatch = true;
+        new MutationObserver(hideSkBranding).observe(feed.shadowRoot, {
+          childList: true,
+          subtree: true,
+          attributes: true,
+          attributeFilter: ['style', 'class']
+        });
+      }
+    });
+  }
+  hideSkBranding();
+  window.addEventListener('load', hideSkBranding);
+  var brandTries = 0;
+  var brandTimer = window.setInterval(function () {
+    hideSkBranding();
+    if (++brandTries > 40) window.clearInterval(brandTimer);
+  }, 500);
 })();

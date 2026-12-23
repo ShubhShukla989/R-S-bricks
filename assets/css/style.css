@@ -1164,6 +1164,43 @@ body.menu-open { overflow: hidden; }
 .why-item p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink-soft); max-width: 58ch; }
 
 /* ============================================================
+   09 INSTAGRAM REELS
+   ============================================================ */
+.ig-reels-intro {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(18px, 4vw, 64px);
+  margin-bottom: clamp(26px, 3.4vw, 42px);
+}
+.ig-reels-intro .display { margin: 0; max-width: 18ch; font-size: clamp(2.2rem, 4.2vw, 4rem); line-height: .95; }
+.ig-reels-note { max-width: 42ch; margin: 0 0 4px; font-size: 13.5px; line-height: 1.7; color: rgba(244, 240, 230, .68); }
+.ig-reels-frame {
+  padding: clamp(10px, 1.4vw, 18px);
+  border: 1px solid var(--dark-line);
+  background: rgba(244, 240, 230, .045);
+}
+.ig-reels-frame .sk-instagram-feed {
+  width: 100%;
+  min-height: 260px;
+  color: rgba(244, 240, 230, .6);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.ig-reels-frame .sk-instagram-feed:empty::before {
+  content: "Loading latest reels";
+  display: grid;
+  place-items: center;
+  min-height: 260px;
+}
+.ig-reels-frame .sk-instagram-feed iframe { width: 100% !important; max-width: 100%; }
+@media (max-width: 860px) {
+  .ig-reels-intro { flex-direction: column; align-items: flex-start; gap: 14px; }
+}
+
+/* ============================================================
    09 CTA BAND
    ============================================================ */
 .cta-band {
@@ -1676,10 +1713,24 @@ body.home .site-header:not(.is-scrolled) .menu-btn { border-color: rgba(15, 61, 
   position: absolute;
   inset: 0;
   z-index: 0;
-  background-image: url("../img/hero-pavers.jpg");
-  background-size: cover;
-  background-position: center center;
-  background-repeat: no-repeat;
+  overflow: hidden;
+  background: #d9d2c5;
+}
+.home-hero-slides { position: absolute; inset: 0; }
+.home-hero-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  opacity: 0;
+  z-index: 0;
+  transition: opacity 1.4s ease;
+}
+.home-hero-slide.is-active { opacity: 1; z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-slide { transition: none; }
 }
 .home-hero-inner {
   position: relative;
@@ -1779,6 +1830,7 @@ body.home .site-header:not(.is-scrolled) .menu-btn { border-color: rgba(15, 61, 
 @media (max-width: 860px) {
   .home-hero { min-height: 100svh; }
   .home-hero-bg { background-position: 62% 72%; }
+  .home-hero-slide { object-position: 58% 62%; }
   .home-hero-inner { align-items: flex-start; padding-top: calc(var(--header-h) + 28px); padding-bottom: 96px; }
   .home-hero-copy { max-width: 100%; }
   .home-hero-kicker { margin-bottom: 16px; font-size: 9px; letter-spacing: .16em; }
