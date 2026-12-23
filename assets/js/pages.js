@@ -87,6 +87,40 @@
     });
   }
 
+  var appTabs = all('.ap-tab');
+  var appPanels = all('.ap-panel');
+
+  function selectApp(key) {
+    appTabs.forEach(function (tab) {
+      var on = tab.dataset.ap === key;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.tabIndex = on ? 0 : -1;
+    });
+    appPanels.forEach(function (panel) {
+      var on = panel.dataset.ap === key;
+      panel.classList.toggle('is-active', on);
+      panel.hidden = !on;
+    });
+  }
+
+  if (appTabs.length && appPanels.length) {
+    appTabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { selectApp(tab.dataset.ap); });
+      tab.addEventListener('keydown', function (e) {
+        var next = null;
+        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % appTabs.length;
+        else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (i - 1 + appTabs.length) % appTabs.length;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = appTabs.length - 1;
+        if (next === null) return;
+        e.preventDefault();
+        appTabs[next].focus();
+        selectApp(appTabs[next].dataset.ap);
+      });
+    });
+  }
+
   var prTabs = all('.pr-tab');
   var prSlabs = all('.pr-slab');
   var prReadout = document.getElementById('pr-readout');
@@ -243,6 +277,30 @@
       });
     });
   });
+
+  var pickButtons = all('.ct-pick');
+  var requirementSelect = document.getElementById('f-requirement');
+
+  function syncPicks(value) {
+    pickButtons.forEach(function (button) {
+      var on = button.dataset.ctPick === value;
+      button.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  if (pickButtons.length && requirementSelect) {
+    pickButtons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        requirementSelect.value = button.dataset.ctPick || '';
+        syncPicks(requirementSelect.value);
+        requirementSelect.dispatchEvent(new Event('change', { bubbles: true }));
+      });
+    });
+    requirementSelect.addEventListener('change', function () {
+      syncPicks(requirementSelect.value);
+    });
+    syncPicks(requirementSelect.value);
+  }
 
   var ticking = false;
 

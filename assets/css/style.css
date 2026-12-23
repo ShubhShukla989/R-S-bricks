@@ -887,6 +887,9 @@ body.menu-open { overflow: hidden; }
 }
 .cat-figure { position: relative; overflow: hidden; aspect-ratio: 16 / 10.5; background: var(--paper-2); }
 .cat-figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cat-credit { margin: 9px 0 0; font-family: var(--font-mono); font-size: 8.5px; line-height: 1.6; letter-spacing: .04em; color: var(--ink-soft); }
+.cat-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.cat-credit a:hover { color: var(--forest); }
 #cat-panel-a .cat-figure { background: #d3cfca; }
 #cat-panel-a .cat-figure img { object-fit: contain; }
 #cat-panel-b .cat-figure img { object-position: 50% 45%; }

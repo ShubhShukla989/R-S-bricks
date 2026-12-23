@@ -99,28 +99,44 @@
 
     <main id="main">
     <section class="pr-hero">
+      <div class="pr-hero-ring" aria-hidden="true"></div>
       <div class="pg-shell">
-        <p class="pg-kicker">06 / How it&rsquo;s built</p>
+        <div class="pg-topline">
+          <span>06 / How it&rsquo;s built</span>
+          <span>Build-up &middot; Layers A&ndash;D</span>
+        </div>
         <div class="pr-hero-grid">
-          <div class="pg-reveal">
-            <h1 class="pg-title">One surface.<span class="pr-thin">Built in layers.</span></h1>
-          </div>
-          <div class="pr-hero-side pg-reveal" style="--d:.08s">
-            <p>A lasting paver surface is a layered build-up, not just the top block. Point to a layer to see what sits beneath your feet — and why each one matters.</p>
+          <div class="pr-hero-copy pg-reveal">
+            <p class="pg-kicker">Inside the build-up</p>
+            <h1 class="pr-title">One surface. <span><em>Four layers deep.</em></span></h1>
+            <p class="pr-hero-lead">A paver surface is only the top block. Below it sit three more layers that level it, carry the load and hold up the whole build. Pick a layer to see what each one does.</p>
             <div class="pg-actions">
               <a href="#build-up" class="btn btn--primary">
                 <span>Explore the build-up</span>
                 <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
               </a>
-              <span class="pr-hero-note">Illustrative only</span>
+              <span class="pr-hero-note">Illustrative build-up &middot; not to scale</span>
             </div>
           </div>
+          <figure class="pr-hero-figure pg-reveal" style="--d:.09s">
+            <img src="assets/img/stock-paver-pattern.jpg" alt="A close, top-down view of a repeating concrete paver surface" width="1600" height="2133" fetchpriority="high" decoding="async">
+            <span class="pr-hero-layer">Visible layer / A</span>
+            <figcaption><span>Reference surface</span><span>Paver block</span></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="pr-lab pg-dark" id="build-up">
+    <section class="pr-lab" id="build-up">
       <div class="pg-shell">
+        <header class="pr-lab-head pg-reveal">
+          <div>
+            <p class="pg-kicker">Build-up lab</p>
+            <h2 class="pg-title">What sits <em>beneath.</em></h2>
+          </div>
+          <p>Select a layer in the section or use the layer tabs. The readout explains what it does &mdash; and why each one matters for the finished surface.</p>
+        </header>
+
         <div class="pr-lab-grid">
           <div class="pr-stage pg-reveal">
             <div class="pr-stage-head">
@@ -128,70 +144,76 @@
               <span>Illustrative / Not to scale</span>
             </div>
             <div class="pr-scene">
+              <div class="pr-datum pr-datum--top"><span>Finished surface level</span></div>
               <div class="pr-stack">
-                <button class="pr-slab pr-slab--a is-active" type="button" data-pr-layer="a" aria-pressed="true" aria-label="Layer A: Paver Block — surface layer">
+                <button class="pr-slab pr-slab--a is-active" type="button" data-pr-layer="a" aria-pressed="true" aria-label="Layer A: Paver block, surface layer">
                   <span class="pr-slab-key">A</span>
-                  <span class="pr-slab-name">Paver Block</span>
+                  <span class="pr-slab-text">
+                    <span class="pr-slab-name">Paver block</span>
+                    <span class="pr-slab-sub">Surface layer</span>
+                  </span>
+                  <span class="pr-slab-meta">60&ndash;80 mm</span>
                 </button>
-                <button class="pr-slab pr-slab--b" type="button" data-pr-layer="b" aria-pressed="false" aria-label="Layer B: Bedding Sand — setting layer">
+                <button class="pr-slab pr-slab--b" type="button" data-pr-layer="b" aria-pressed="false" aria-label="Layer B: Bedding sand, setting layer">
                   <span class="pr-slab-key">B</span>
-                  <span class="pr-slab-name">Bedding Sand</span>
+                  <span class="pr-slab-text">
+                    <span class="pr-slab-name">Bedding sand</span>
+                    <span class="pr-slab-sub">Setting layer</span>
+                  </span>
+                  <span class="pr-slab-meta">~40 mm</span>
                 </button>
-                <button class="pr-slab pr-slab--c" type="button" data-pr-layer="c" aria-pressed="false" aria-label="Layer C: Base Course — load layer">
+                <button class="pr-slab pr-slab--c" type="button" data-pr-layer="c" aria-pressed="false" aria-label="Layer C: Base course, load layer">
                   <span class="pr-slab-key">C</span>
-                  <span class="pr-slab-name">Base Course</span>
+                  <span class="pr-slab-text">
+                    <span class="pr-slab-name">Base course</span>
+                    <span class="pr-slab-sub">Load layer</span>
+                  </span>
+                  <span class="pr-slab-meta">100&ndash;150 mm</span>
                 </button>
-                <button class="pr-slab pr-slab--d" type="button" data-pr-layer="d" aria-pressed="false" aria-label="Layer D: Subgrade — ground layer">
+                <button class="pr-slab pr-slab--d" type="button" data-pr-layer="d" aria-pressed="false" aria-label="Layer D: Subgrade, ground layer">
                   <span class="pr-slab-key">D</span>
-                  <span class="pr-slab-name">Subgrade</span>
+                  <span class="pr-slab-text">
+                    <span class="pr-slab-name">Subgrade</span>
+                    <span class="pr-slab-sub">Ground layer</span>
+                  </span>
+                  <span class="pr-slab-meta">Compacted in situ</span>
                 </button>
               </div>
+              <div class="pr-datum pr-datum--base"><span>Prepared ground</span></div>
             </div>
             <div class="pr-stage-foot">
-              <span>Hover, tap or click a layer</span>
+              <span>Tap or click a layer</span>
               <span>R&amp;S / Build-up</span>
             </div>
           </div>
 
           <div class="pr-panel pg-reveal" style="--d:.08s">
-            <div class="pr-panel-head">
-              <p class="pg-kicker pg-kicker--gold">06 / How it&rsquo;s built</p>
-              <h2 class="pg-title">What sits <em>beneath.</em></h2>
+            <div class="pr-panel-top">
+              <span>Layer readout</span>
+              <span>R&amp;S / Build-up</span>
             </div>
             <div class="pr-tabs" role="tablist" aria-label="Build-up layers">
               <button class="pr-tab is-active" id="pr-tab-a" type="button" role="tab" aria-selected="true" aria-controls="pr-readout" data-pr-layer="a" data-pr-kicker="Layer A" data-pr-thickness="60–80" data-pr-unit="mm" data-pr-title="Paver Block" data-pr-desc="The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Available in 60 mm and 80 mm thickness." data-pr-role="Surface layer" tabindex="0">
                 <span class="pr-tab-key">A</span>
-                <span class="pr-tab-text">
-                  <strong>Paver Block</strong>
-                  <small>60–80 mm · Surface</small>
-                </span>
+                <span class="pr-tab-text">Paver<small>Surface</small></span>
               </button>
               <button class="pr-tab" id="pr-tab-b" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="b" data-pr-kicker="Layer B" data-pr-thickness="~40" data-pr-unit="mm" data-pr-title="Bedding Sand" data-pr-desc="A screeded sand bedding layer that levels the base and lets the pavers seat evenly. Actual depth depends on the design and site conditions." data-pr-role="Setting layer" tabindex="-1">
                 <span class="pr-tab-key">B</span>
-                <span class="pr-tab-text">
-                  <strong>Bedding Sand</strong>
-                  <small>Setting layer</small>
-                </span>
+                <span class="pr-tab-text">Bedding<small>Setting</small></span>
               </button>
               <button class="pr-tab" id="pr-tab-c" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="c" data-pr-kicker="Layer C" data-pr-thickness="100–150" data-pr-unit="mm" data-pr-title="Base Course" data-pr-desc="A compacted granular base that spreads load and supports the bedding layer. Thickness and material depend on traffic, soil and design." data-pr-role="Load layer" tabindex="-1">
                 <span class="pr-tab-key">C</span>
-                <span class="pr-tab-text">
-                  <strong>Base Course</strong>
-                  <small>Load layer</small>
-                </span>
+                <span class="pr-tab-text">Base<small>Load</small></span>
               </button>
               <button class="pr-tab" id="pr-tab-d" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="d" data-pr-kicker="Layer D" data-pr-thickness="Compacted" data-pr-unit="in situ" data-pr-title="Subgrade" data-pr-desc="The prepared ground beneath the build-up. It must be stable, drained and compacted so the layers above can perform as designed." data-pr-role="Ground layer" tabindex="-1">
                 <span class="pr-tab-key">D</span>
-                <span class="pr-tab-text">
-                  <strong>Subgrade</strong>
-                  <small>Ground layer</small>
-                </span>
+                <span class="pr-tab-text">Subgrade<small>Ground</small></span>
               </button>
             </div>
 
             <div class="pr-readout" id="pr-readout" role="tabpanel" aria-labelledby="pr-tab-a" tabindex="0">
               <div class="pr-readout-top">
-                <p class="pg-kicker pg-kicker--gold" id="pr-readout-kicker">Layer A</p>
+                <p class="pg-kicker" id="pr-readout-kicker">Layer A</p>
                 <span class="pr-thickness">
                   <span id="pr-readout-thickness">60–80</span>
                   <small><span id="pr-readout-unit">mm</span></small>
@@ -207,62 +229,68 @@
       </div>
     </section>
 
-    <section class="pr-sequence">
+    <section class="pr-seq">
       <div class="pg-shell">
-        <div class="pr-seq-head pg-reveal">
+        <header class="pr-seq-head pg-reveal">
           <div>
             <p class="pg-kicker">Enquiry to finish</p>
             <h2 class="pg-title">A clear sequence, <em>start to finish.</em></h2>
           </div>
           <p>Five practical steps keep the product, the supply and the site moving toward the same laid surface.</p>
-        </div>
-        <ol class="pr-steps">
-          <li class="pr-step pg-reveal">
-            <span class="pr-step-num">01</span>
-            <h3>Site &amp; requirement</h3>
+        </header>
+
+        <ol class="pr-seq-list">
+          <li class="pr-seq-step pg-reveal">
+            <span class="pr-seq-num">01</span>
+            <h3>Site &amp; <em>requirement</em></h3>
             <p>Share the area, application, site location and approximate quantity, along with any drawings or levels available.</p>
           </li>
-          <li class="pr-step pg-reveal" style="--d:.05s">
-            <span class="pr-step-num">02</span>
-            <h3>Specification</h3>
+          <li class="pr-seq-step pg-reveal" style="--d:.05s">
+            <span class="pr-seq-num">02</span>
+            <h3><em>Specification</em></h3>
             <p>Product, paver shape, thickness, colour and base build-up are matched to the application and confirmed.</p>
           </li>
-          <li class="pr-step pg-reveal" style="--d:.1s">
-            <span class="pr-step-num">03</span>
-            <h3>Supply plan</h3>
+          <li class="pr-seq-step pg-reveal" style="--d:.1s">
+            <span class="pr-seq-num">03</span>
+            <h3>Supply <em>plan</em></h3>
             <p>Quantities, availability, delivery sequence and timelines are set out before the order is confirmed.</p>
           </li>
-          <li class="pr-step pg-reveal" style="--d:.15s">
-            <span class="pr-step-num">04</span>
-            <h3>Site preparation</h3>
+          <li class="pr-seq-step pg-reveal" style="--d:.15s">
+            <span class="pr-seq-num">04</span>
+            <h3>Site <em>preparation</em></h3>
             <p>Excavation, subgrade, base course and bedding are prepared to the specification for the site and load.</p>
           </li>
-          <li class="pr-step pg-reveal" style="--d:.2s">
-            <span class="pr-step-num">05</span>
-            <h3>Laying &amp; finishing</h3>
+          <li class="pr-seq-step pg-reveal" style="--d:.2s">
+            <span class="pr-seq-num">05</span>
+            <h3>Laying &amp; <em>finishing</em></h3>
             <p>Pavers are set to pattern, cut at edges, compacted and finished so the surface sits true and drains.</p>
           </li>
         </ol>
+
         <div class="pr-seq-note pg-reveal">
-          <span>Each site is different — scope is confirmed before work begins.</span>
-          <span>Questions on the build-up? <a href="contact.html">Talk to the team</a> or <a href="tel:+918452876623">call +91 84528 76623</a>.</span>
+          <span>Each site is different &mdash; scope is confirmed before work begins.</span>
+          <span>Questions on the build-up? <a href="contact.html#enquiry-form">Talk to the team</a> or <a href="tel:+918452876623">call +91 84528 76623</a>.</span>
         </div>
       </div>
     </section>
 
-    <section class="pr-outro pg-dark">
+    <section class="pr-outro">
+      <div class="pr-outro-ghost" aria-hidden="true">A—D</div>
       <div class="pg-shell">
         <div class="pr-outro-grid">
           <div class="pg-reveal">
-            <p class="pg-kicker pg-kicker--gold">Discuss site requirements</p>
-            <h2 class="pg-title">Ready to build it <em>from the ground up?</em></h2>
+            <p class="pg-kicker">Discuss site requirements</p>
+            <h2>Ready to build it <em>from the ground up?</em></h2>
           </div>
           <div class="pr-outro-side pg-reveal" style="--d:.08s">
-            <p>Tell us the area, the application and the quantity. We&rsquo;ll help pick the right paver, thickness and laying plan.</p>
-            <a href="contact.html" class="btn btn--light">
-              <span>Request a Quote</span>
-              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-            </a>
+            <p>Tell us the area, the application and the quantity. We&rsquo;ll help pick the right paver, thickness and laying plan, then confirm the next step.</p>
+            <div class="pg-actions">
+              <a href="contact.html#enquiry-form" class="btn btn--light">
+                <span>Request a quote</span>
+                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+              </a>
+              <a href="tel:+918452876623" class="pr-outro-phone">+91 84528 76623</a>
+            </div>
           </div>
         </div>
       </div>
