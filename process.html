@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,400..900;1,400..900&family=Inter:wght@300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body id="top" class="page page--process">
@@ -96,208 +97,173 @@
     </div>
   </div>
 
-  <main id="main">
-    <section class="section process" id="process">
-      <div class="container">
-        <header class="section-head reveal">
-          <p><span class="idx">06</span>How it's built</p>
-          <p class="section-head-r">Illustrative build-up</p>
-        </header>
-
-        <div class="split-intro">
-          <h1 class="display reveal">One surface.<br><span class="soft">Built in</span> <em class="serif">layers.</em></h1>
-          <p class="side-note reveal" style="--d:.1s">
-            A lasting paver surface is a layered build-up, not just a top block. Point to a layer to see what sits beneath your feet — and why each one matters.
-          </p>
-        </div>
-
-        <div class="process-grid">
-          <div class="layer-side reveal">
-            <div class="layer-tabs" role="tablist" aria-label="Pavement layers">
-              <button class="layer-tab is-active" type="button" role="tab" id="ltab-a" aria-selected="true" aria-controls="layer-detail" data-layer="a">
-                <span class="layer-key">A</span>
-                <span class="layer-info">
-                  <span class="layer-name">Paver Block</span>
-                  <span class="layer-role">Surface layer</span>
-                </span>
-              </button>
-              <button class="layer-tab" type="button" role="tab" id="ltab-b" aria-selected="false" aria-controls="layer-detail" data-layer="b" tabindex="-1">
-                <span class="layer-key">B</span>
-                <span class="layer-info">
-                  <span class="layer-name">Bedding Sand</span>
-                  <span class="layer-role">Setting layer</span>
-                </span>
-              </button>
-              <button class="layer-tab" type="button" role="tab" id="ltab-c" aria-selected="false" aria-controls="layer-detail" data-layer="c" tabindex="-1">
-                <span class="layer-key">C</span>
-                <span class="layer-info">
-                  <span class="layer-name">Base Course</span>
-                  <span class="layer-role">Load layer</span>
-                </span>
-              </button>
-              <button class="layer-tab" type="button" role="tab" id="ltab-d" aria-selected="false" aria-controls="layer-detail" data-layer="d" tabindex="-1">
-                <span class="layer-key">D</span>
-                <span class="layer-info">
-                  <span class="layer-name">Subgrade</span>
-                  <span class="layer-role">Ground layer</span>
-                </span>
-              </button>
-            </div>
-
-            <div class="layer-detail" id="layer-detail" aria-live="polite">
-              <p class="eyebrow eyebrow--accent" id="layer-eyebrow">Layer A — Surface</p>
-              <h3 id="layer-title">Paver Block</h3>
-              <p id="layer-desc">The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Paver blocks are available in 60 mm and 80 mm thickness.</p>
-            </div>
-
-            <p class="layer-note">Illustrative build-up only. Actual layer thickness and specification depend on site soil, load and design.</p>
-
-            <a href="contact.html" class="text-link">
-              <span class="link-label">Discuss site requirements</span>
-              <span class="arrow-box"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></span>
-            </a>
+    <main id="main">
+    <section class="pr-hero">
+      <div class="pg-shell">
+        <p class="pg-kicker">06 / How it&rsquo;s built</p>
+        <div class="pr-hero-grid">
+          <div class="pg-reveal">
+            <h1 class="pg-title">One surface.<span class="pr-thin">Built in layers.</span></h1>
           </div>
-
-          <div class="schematic reveal" style="--d:.1s">
-            <div class="schematic-head">
-              <span><i class="dot dot--gold" aria-hidden="true"></i>R&amp;S / Paver build-up</span>
-              <span>Illustrative / Not to scale</span>
-            </div>
-            <div class="schematic-scroll" tabindex="0" role="group" aria-label="Pavement build-up diagram. Scroll horizontally to view the full cross-section.">
-            <svg class="schematic-svg" viewBox="0 0 880 560" role="img" aria-labelledby="buildup-title buildup-desc">
-              <title id="buildup-title">Paver pavement build-up cross-section</title>
-              <desc id="buildup-desc">Illustrative section showing paver blocks over a bedding sand layer, aggregate base course and compacted subgrade, marked with hotspots A to D.</desc>
-              <defs>
-                <pattern id="p-grid" width="40" height="40" patternUnits="userSpaceOnUse">
-                  <path d="M40 0H0V40" fill="none" stroke="rgba(244,240,230,.055)" stroke-width="1"/>
-                </pattern>
-                <pattern id="p-sand" width="16" height="14" patternUnits="userSpaceOnUse">
-                  <circle cx="3" cy="4" r="1.2" fill="#d9b25f" opacity=".6"/>
-                  <circle cx="11" cy="10" r="1" fill="#f4f0e6" opacity=".45"/>
-                  <circle cx="12" cy="3" r=".8" fill="#d9b25f" opacity=".45"/>
-                </pattern>
-                <pattern id="p-base" width="36" height="28" patternUnits="userSpaceOnUse">
-                  <path d="M2 24L13 7L24 24Z" fill="none" stroke="#8b9a92" stroke-width="1.2" opacity=".5"/>
-                  <path d="M21 10L28 3L35 10" fill="none" stroke="#8b9a92" stroke-width="1.2" opacity=".35"/>
-                </pattern>
-                <pattern id="p-ground" width="28" height="18" patternUnits="userSpaceOnUse">
-                  <path d="M0 14L8 8M11 16L19 10M21 14L28 8" stroke="#5f6f66" stroke-width="1.3" opacity=".7"/>
-                </pattern>
-              </defs>
-
-              <rect width="880" height="560" fill="none"/>
-
-              <!-- finished level marker -->
-              <line x1="158" y1="84" x2="778" y2="84" stroke="rgba(244,240,230,.3)" stroke-width="1" stroke-dasharray="4 5"/>
-              <text x="158" y="72" class="svg-note">Finished surface level</text>
-              <polygon points="770,84 778,79 778,89" fill="rgba(244,240,230,.5)"/>
-
-              <!-- LAYER A : PAVERS -->
-              <g class="layer is-active" data-layer="a">
-                <text x="138" y="128" text-anchor="end" class="svg-label">Paver block</text>
-                <text x="138" y="144" text-anchor="end" class="svg-dim">60–80 mm</text>
-                <g class="pavers">
-                  <rect x="158" y="100" width="72" height="64" rx="10" fill="#c9a24a"/>
-                  <rect x="236" y="100" width="72" height="64" rx="10" fill="#b5654a"/>
-                  <rect x="314" y="100" width="72" height="64" rx="10" fill="#e7dfcd"/>
-                  <rect x="392" y="100" width="72" height="64" rx="10" fill="#3f6d5a"/>
-                  <rect x="470" y="100" width="72" height="64" rx="10" fill="#c9a24a"/>
-                  <rect x="548" y="100" width="72" height="64" rx="10" fill="#b5654a"/>
-                  <rect x="626" y="100" width="72" height="64" rx="10" fill="#e7dfcd"/>
-                  <rect x="704" y="100" width="72" height="64" rx="10" fill="#3f6d5a"/>
-                  <path d="M170 108h48M248 108h48M326 108h48M404 108h48M482 108h48M560 108h48M638 108h48M716 108h48" stroke="rgba(13,26,21,.3)" stroke-width="2" stroke-linecap="round"/>
-                </g>
-                <g class="hotspot" transform="translate(740 132)">
-                  <circle class="hotspot-ring" r="25"/>
-                  <circle class="hotspot-dot" r="16"/>
-                  <text class="hotspot-txt" y="4.5" text-anchor="middle">A</text>
-                </g>
-              </g>
-
-              <!-- LAYER B : BEDDING SAND -->
-              <g class="layer" data-layer="b">
-                <text x="138" y="199" text-anchor="end" class="svg-label">Bedding sand</text>
-                <text x="138" y="215" text-anchor="end" class="svg-dim">40 mm</text>
-                <rect x="158" y="172" width="618" height="60" fill="#221e17" stroke="rgba(244,240,230,.28)" stroke-width="1"/>
-                <rect x="158" y="172" width="618" height="60" fill="url(#p-sand)"/>
-                <g class="hotspot" transform="translate(740 202)">
-                  <circle class="hotspot-ring" r="25"/>
-                  <circle class="hotspot-dot" r="16"/>
-                  <text class="hotspot-txt" y="4.5" text-anchor="middle">B</text>
-                </g>
-              </g>
-
-              <!-- LAYER C : BASE COURSE -->
-              <g class="layer" data-layer="c">
-                <text x="138" y="303" text-anchor="end" class="svg-label">Base course</text>
-                <text x="138" y="319" text-anchor="end" class="svg-dim">100–150 mm</text>
-                <rect x="158" y="240" width="618" height="140" fill="#16211d" stroke="rgba(244,240,230,.28)" stroke-width="1"/>
-                <rect x="158" y="240" width="618" height="140" fill="url(#p-base)"/>
-                <g class="hotspot" transform="translate(740 310)">
-                  <circle class="hotspot-ring" r="25"/>
-                  <circle class="hotspot-dot" r="16"/>
-                  <text class="hotspot-txt" y="4.5" text-anchor="middle">C</text>
-                </g>
-              </g>
-
-              <!-- LAYER D : SUBGRADE -->
-              <g class="layer" data-layer="d">
-                <text x="138" y="430" text-anchor="end" class="svg-label">Subgrade</text>
-                <text x="138" y="446" text-anchor="end" class="svg-dim">Compacted</text>
-                <rect x="158" y="388" width="618" height="96" fill="#101814" stroke="rgba(244,240,230,.28)" stroke-width="1"/>
-                <rect x="158" y="388" width="618" height="96" fill="url(#p-ground)"/>
-                <g class="hotspot" transform="translate(740 436)">
-                  <circle class="hotspot-ring" r="25"/>
-                  <circle class="hotspot-dot" r="16"/>
-                  <text class="hotspot-txt" y="4.5" text-anchor="middle">D</text>
-                </g>
-              </g>
-
-              <!-- reference marks -->
-              <text x="158" y="524" class="svg-note">Ref. RS-PVB-01 / Conceptual section</text>
-              <text x="776" y="524" text-anchor="end" class="svg-note">Not to scale</text>
-              <g stroke="rgba(244,240,230,.35)" stroke-width="1" fill="none">
-                <path d="M158 500h618"/>
-              </g>
-            </svg>
-            </div>
-            <div class="schematic-foot">
-              <span><i class="dot dot--gold" aria-hidden="true"></i>Active layer</span>
-              <span class="legend-hover"><i class="dot dot--ring" aria-hidden="true"></i>Hover a layer</span>
-              <span class="legend-tap"><i class="dot dot--ring" aria-hidden="true"></i>Tap a layer</span>
-              <span class="schematic-swipe">Swipe diagram <span aria-hidden="true">&rarr;</span></span>
-              <span class="schematic-foot-r">R&amp;S / Build-up</span>
+          <div class="pr-hero-side pg-reveal" style="--d:.08s">
+            <p>A lasting paver surface is a layered build-up, not just the top block. Point to a layer to see what sits beneath your feet — and why each one matters.</p>
+            <div class="pg-actions">
+              <a href="#build-up" class="btn btn--primary">
+                <span>Explore the build-up</span>
+                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+              </a>
+              <span class="pr-hero-note">Illustrative only</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="cta-title">
-      <div class="container">
-        <p class="eyebrow eyebrow--gold reveal">Start a requirement</p>
-        <div class="cta-grid">
-          <h2 class="display reveal" id="cta-title">Ready to pave<br><span class="cta-serif">what's next?</span></h2>
-          <div class="cta-side reveal" style="--d:.1s">
-            <p>Tell us the area, the application and the quantity. We'll help pick the right paver, thickness and laying plan.</p>
-            <div class="cta-actions">
-              <a href="contact.html" class="btn btn--light">
-                <span>Request a Quote</span>
-                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-              </a>
-              <a href="tel:+918452876623" class="btn btn--outline-light">
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>Call the Team</span>
-              </a>
+    <section class="pr-lab pg-dark" id="build-up">
+      <div class="pg-shell">
+        <div class="pr-lab-grid">
+          <div class="pr-stage pg-reveal">
+            <div class="pr-stage-head">
+              <span>R&amp;S / Paver build-up</span>
+              <span>Illustrative / Not to scale</span>
+            </div>
+            <div class="pr-scene">
+              <div class="pr-stack">
+                <button class="pr-slab pr-slab--a is-active" type="button" data-pr-layer="a" aria-pressed="true" aria-label="Layer A: Paver Block — surface layer">
+                  <span class="pr-slab-key">A</span>
+                  <span class="pr-slab-name">Paver Block</span>
+                </button>
+                <button class="pr-slab pr-slab--b" type="button" data-pr-layer="b" aria-pressed="false" aria-label="Layer B: Bedding Sand — setting layer">
+                  <span class="pr-slab-key">B</span>
+                  <span class="pr-slab-name">Bedding Sand</span>
+                </button>
+                <button class="pr-slab pr-slab--c" type="button" data-pr-layer="c" aria-pressed="false" aria-label="Layer C: Base Course — load layer">
+                  <span class="pr-slab-key">C</span>
+                  <span class="pr-slab-name">Base Course</span>
+                </button>
+                <button class="pr-slab pr-slab--d" type="button" data-pr-layer="d" aria-pressed="false" aria-label="Layer D: Subgrade — ground layer">
+                  <span class="pr-slab-key">D</span>
+                  <span class="pr-slab-name">Subgrade</span>
+                </button>
+              </div>
+            </div>
+            <div class="pr-stage-foot">
+              <span>Hover, tap or click a layer</span>
+              <span>R&amp;S / Build-up</span>
             </div>
           </div>
+
+          <div class="pr-panel pg-reveal" style="--d:.08s">
+            <div class="pr-panel-head">
+              <p class="pg-kicker pg-kicker--gold">06 / How it&rsquo;s built</p>
+              <h2 class="pg-title">What sits <em>beneath.</em></h2>
+            </div>
+            <div class="pr-tabs" role="tablist" aria-label="Build-up layers">
+              <button class="pr-tab is-active" id="pr-tab-a" type="button" role="tab" aria-selected="true" aria-controls="pr-readout" data-pr-layer="a" data-pr-kicker="Layer A" data-pr-thickness="60–80" data-pr-unit="mm" data-pr-title="Paver Block" data-pr-desc="The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Available in 60 mm and 80 mm thickness." data-pr-role="Surface layer" tabindex="0">
+                <span class="pr-tab-key">A</span>
+                <span class="pr-tab-text">
+                  <strong>Paver Block</strong>
+                  <small>60–80 mm · Surface</small>
+                </span>
+              </button>
+              <button class="pr-tab" id="pr-tab-b" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="b" data-pr-kicker="Layer B" data-pr-thickness="~40" data-pr-unit="mm" data-pr-title="Bedding Sand" data-pr-desc="A screeded sand bedding layer that levels the base and lets the pavers seat evenly. Actual depth depends on the design and site conditions." data-pr-role="Setting layer" tabindex="-1">
+                <span class="pr-tab-key">B</span>
+                <span class="pr-tab-text">
+                  <strong>Bedding Sand</strong>
+                  <small>Setting layer</small>
+                </span>
+              </button>
+              <button class="pr-tab" id="pr-tab-c" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="c" data-pr-kicker="Layer C" data-pr-thickness="100–150" data-pr-unit="mm" data-pr-title="Base Course" data-pr-desc="A compacted granular base that spreads load and supports the bedding layer. Thickness and material depend on traffic, soil and design." data-pr-role="Load layer" tabindex="-1">
+                <span class="pr-tab-key">C</span>
+                <span class="pr-tab-text">
+                  <strong>Base Course</strong>
+                  <small>Load layer</small>
+                </span>
+              </button>
+              <button class="pr-tab" id="pr-tab-d" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="d" data-pr-kicker="Layer D" data-pr-thickness="Compacted" data-pr-unit="in situ" data-pr-title="Subgrade" data-pr-desc="The prepared ground beneath the build-up. It must be stable, drained and compacted so the layers above can perform as designed." data-pr-role="Ground layer" tabindex="-1">
+                <span class="pr-tab-key">D</span>
+                <span class="pr-tab-text">
+                  <strong>Subgrade</strong>
+                  <small>Ground layer</small>
+                </span>
+              </button>
+            </div>
+
+            <div class="pr-readout" id="pr-readout" role="tabpanel" aria-labelledby="pr-tab-a" tabindex="0">
+              <div class="pr-readout-top">
+                <p class="pg-kicker pg-kicker--gold" id="pr-readout-kicker">Layer A</p>
+                <span class="pr-thickness">
+                  <span id="pr-readout-thickness">60–80</span>
+                  <small><span id="pr-readout-unit">mm</span></small>
+                </span>
+              </div>
+              <h3 id="pr-readout-title">Paver Block</h3>
+              <p id="pr-readout-desc">The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Available in 60 mm and 80 mm thickness.</p>
+              <span class="pr-readout-role" id="pr-readout-role">Surface layer</span>
+            </div>
+            <p class="pr-disclaimer">Illustrative build-up only. Actual layer thickness and specification depend on site soil, load, drainage and design.</p>
+          </div>
         </div>
-        <div class="cta-foot reveal">
-          <span>Paver blocks · Fly ash bricks · Concrete blocks · Laying</span>
-          <span class="cta-foot-r">
-            <a href="tel:+918452876623">+91 84528 76623</a>
-            <a href="mailto:rsbricksmanufacturing@gmail.com">rsbricksmanufacturing@gmail.com</a>
-          </span>
+      </div>
+    </section>
+
+    <section class="pr-sequence">
+      <div class="pg-shell">
+        <div class="pr-seq-head pg-reveal">
+          <div>
+            <p class="pg-kicker">Enquiry to finish</p>
+            <h2 class="pg-title">A clear sequence, <em>start to finish.</em></h2>
+          </div>
+          <p>Five practical steps keep the product, the supply and the site moving toward the same laid surface.</p>
+        </div>
+        <ol class="pr-steps">
+          <li class="pr-step pg-reveal">
+            <span class="pr-step-num">01</span>
+            <h3>Site &amp; requirement</h3>
+            <p>Share the area, application, site location and approximate quantity, along with any drawings or levels available.</p>
+          </li>
+          <li class="pr-step pg-reveal" style="--d:.05s">
+            <span class="pr-step-num">02</span>
+            <h3>Specification</h3>
+            <p>Product, paver shape, thickness, colour and base build-up are matched to the application and confirmed.</p>
+          </li>
+          <li class="pr-step pg-reveal" style="--d:.1s">
+            <span class="pr-step-num">03</span>
+            <h3>Supply plan</h3>
+            <p>Quantities, availability, delivery sequence and timelines are set out before the order is confirmed.</p>
+          </li>
+          <li class="pr-step pg-reveal" style="--d:.15s">
+            <span class="pr-step-num">04</span>
+            <h3>Site preparation</h3>
+            <p>Excavation, subgrade, base course and bedding are prepared to the specification for the site and load.</p>
+          </li>
+          <li class="pr-step pg-reveal" style="--d:.2s">
+            <span class="pr-step-num">05</span>
+            <h3>Laying &amp; finishing</h3>
+            <p>Pavers are set to pattern, cut at edges, compacted and finished so the surface sits true and drains.</p>
+          </li>
+        </ol>
+        <div class="pr-seq-note pg-reveal">
+          <span>Each site is different — scope is confirmed before work begins.</span>
+          <span>Questions on the build-up? <a href="contact.html">Talk to the team</a> or <a href="tel:+918452876623">call +91 84528 76623</a>.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pr-outro pg-dark">
+      <div class="pg-shell">
+        <div class="pr-outro-grid">
+          <div class="pg-reveal">
+            <p class="pg-kicker pg-kicker--gold">Discuss site requirements</p>
+            <h2 class="pg-title">Ready to build it <em>from the ground up?</em></h2>
+          </div>
+          <div class="pr-outro-side pg-reveal" style="--d:.08s">
+            <p>Tell us the area, the application and the quantity. We&rsquo;ll help pick the right paver, thickness and laying plan.</p>
+            <a href="contact.html" class="btn btn--light">
+              <span>Request a Quote</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -393,5 +359,6 @@
   </a>
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages.js"></script>
 </body>
 </html>

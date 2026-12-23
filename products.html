@@ -15,6 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:ital,wght@0,400..900;1,400..900&family=Inter:wght@300..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body id="top" class="page page--products">
@@ -96,87 +97,104 @@
     </div>
   </div>
 
-  <main id="main">
-    <section class="section products" id="products">
-      <div class="container">
-        <header class="section-head reveal">
-          <p><span class="idx">04</span>Product collection</p>
-          <p class="section-head-r">04 categories / 15 product lines</p>
-        </header>
-
-        <div class="split-intro">
-          <h1 class="display reveal">The R&amp;S<br><span class="soft">Catalogue.</span></h1>
-          <p class="side-note reveal" style="--d:.1s">
-            Paver blocks in 12 shapes, fly ash bricks, and solid and hollow concrete blocks — manufactured, supplied and laid by one team. Sizes, colours and availability are confirmed on enquiry.
-          </p>
+    <main id="main">
+    <section class="pl-hero pg-dark">
+      <span class="pl-hero-ghost" aria-hidden="true">R&amp;S</span>
+      <div class="pg-shell">
+        <div class="pl-topline">
+          <span>04 / Product collection</span>
+          <span>04 categories / 15 product lines</span>
         </div>
-
-        <div class="catalogue">
-          <div class="cat-nav reveal">
-            <div class="cat-list" role="tablist" aria-label="Product categories">
-              <button class="cat-btn is-active" type="button" role="tab" id="cat-tab-a" aria-selected="true" aria-controls="cat-panel-a" data-cat="a">
-                <span class="cat-key">A</span>
-                <span class="cat-name">Paver Blocks</span>
-                <span class="cat-count">12</span>
-                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-              </button>
-              <button class="cat-btn" type="button" role="tab" id="cat-tab-b" aria-selected="false" aria-controls="cat-panel-b" data-cat="b" tabindex="-1">
-                <span class="cat-key">B</span>
-                <span class="cat-name">Fly Ash Bricks</span>
-                <span class="cat-count">01</span>
-                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-              </button>
-              <button class="cat-btn" type="button" role="tab" id="cat-tab-c" aria-selected="false" aria-controls="cat-panel-c" data-cat="c" tabindex="-1">
-                <span class="cat-key">C</span>
-                <span class="cat-name">Solid Concrete Blocks</span>
-                <span class="cat-count">01</span>
-                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-              </button>
-              <button class="cat-btn" type="button" role="tab" id="cat-tab-d" aria-selected="false" aria-controls="cat-panel-d" data-cat="d" tabindex="-1">
-                <span class="cat-key">D</span>
-                <span class="cat-name">Hollow Concrete Blocks</span>
-                <span class="cat-count">01</span>
-                <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
-              </button>
-            </div>
-
-            <p class="cat-note">Product availability, specifications, colours and delivery timelines are confirmed on enquiry.</p>
-
-            <a href="assets/docs/RS_Bricks_Product_Catalogue.pdf" target="_blank" rel="noopener" class="range-card">
-              <img src="assets/img/paver-blocks.jpg" alt="R&amp;S Bricks product catalogue — paver blocks range" width="1254" height="1254" loading="lazy" decoding="async">
-              <span class="range-info">
-                <span class="doc-kicker">Product catalogue</span>
-                <span class="range-title">Open the full catalogue (PDF)</span>
-              </span>
-              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+        <div class="pl-hero-grid">
+          <div class="pg-reveal">
+            <h1 class="pl-title">The R&amp;S <em>Catalogue.</em></h1>
+          </div>
+          <div class="pl-hero-side pg-reveal" style="--d:.08s">
+            <p>Paver blocks in 12 shapes, fly ash bricks, and solid and hollow concrete blocks — manufactured, supplied and laid by one team. Sizes, colours and availability are confirmed on enquiry.</p>
+            <a href="#catalogue" class="pg-link">
+              <span>Browse the collection</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M3 9l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
             </a>
           </div>
+        </div>
+        <div class="pl-hero-stats pg-reveal" style="--d:.14s">
+          <div class="pl-hero-stat"><strong>12</strong><span>Paver shapes</span></div>
+          <div class="pl-hero-stat"><strong>04</strong><span>Product categories</span></div>
+          <div class="pl-hero-stat"><strong>60–80 mm</strong><span>Paver thickness</span></div>
+        </div>
+      </div>
+    </section>
 
-          <div class="cat-panels reveal" style="--d:.1s">
-            <article class="cat-panel is-active" id="cat-panel-a" role="tabpanel" aria-labelledby="cat-tab-a" data-cat="a">
-              <figure class="cat-figure">
-                <img src="assets/img/paver-blocks.jpg" alt="R&amp;S Bricks paver blocks in 12 shapes — I Shape, Zig-Zag, Uni Paver, Hexagon, T Shape, Double T, Holland, Octagon, Square, Rectangle, Curve and Fan Shape" width="1254" height="1254" loading="lazy" decoding="async">
-                <span class="tag tag--tl">Collection A</span>
-                <span class="tag tag--br"><i class="dot dot--gold" aria-hidden="true"></i>12 shapes</span>
-              </figure>
-              <div class="cat-info">
-                <div class="cat-info-head">
-                  <div>
-                    <p class="eyebrow">Category A</p>
-                    <h3 class="cat-title">Paver Blocks</h3>
+    <section class="pl-library" id="catalogue">
+      <div class="pg-shell">
+        <div class="pl-lib-grid">
+          <aside class="pl-rail">
+            <div class="pl-rail-head">
+              <span>Collection index</span>
+              <span>04 lines</span>
+            </div>
+            <div class="pl-tabs" role="tablist" aria-label="Product collections" aria-orientation="vertical">
+              <button class="pl-tab is-active" id="pl-tab-a" type="button" role="tab" aria-selected="true" aria-controls="pl-panel-a" data-pl="a" tabindex="0">
+                <span class="pl-tab-key">A</span>
+                <span class="pl-tab-name">Paver Blocks</span>
+                <span class="pl-tab-count">12 shapes</span>
+              </button>
+              <button class="pl-tab" id="pl-tab-b" type="button" role="tab" aria-selected="false" aria-controls="pl-panel-b" data-pl="b" tabindex="-1">
+                <span class="pl-tab-key">B</span>
+                <span class="pl-tab-name">Fly Ash Bricks</span>
+                <span class="pl-tab-count">01 line</span>
+              </button>
+              <button class="pl-tab" id="pl-tab-c" type="button" role="tab" aria-selected="false" aria-controls="pl-panel-c" data-pl="c" tabindex="-1">
+                <span class="pl-tab-key">C</span>
+                <span class="pl-tab-name">Solid Concrete Blocks</span>
+                <span class="pl-tab-count">01 line</span>
+              </button>
+              <button class="pl-tab" id="pl-tab-d" type="button" role="tab" aria-selected="false" aria-controls="pl-panel-d" data-pl="d" tabindex="-1">
+                <span class="pl-tab-key">D</span>
+                <span class="pl-tab-name">Hollow Concrete Blocks</span>
+                <span class="pl-tab-count">01 line</span>
+              </button>
+            </div>
+            <p class="pl-rail-note">Product availability, specifications, colours and delivery timelines are confirmed on enquiry.</p>
+            <a href="assets/docs/RS_Bricks_Product_Catalogue.pdf" target="_blank" rel="noopener" class="pl-rail-doc">
+              <span>
+                <small>Product catalogue / PDF</small>
+                <strong>Open the full catalogue</strong>
+              </span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </aside>
+
+          <div class="pl-stage">
+            <article class="pl-panel is-active" id="pl-panel-a" role="tabpanel" aria-labelledby="pl-tab-a" data-pl="a">
+              <div class="pl-panel-media">
+                <figure class="pl-figure">
+                  <div class="pl-figure-frame">
+                    <span class="pl-badge">A</span>
+                    <img src="assets/img/paver-blocks.jpg" alt="A display of concrete paver blocks in several shapes and colours" width="1254" height="1254" fetchpriority="high" decoding="async">
+                    <span class="pl-tag"><i></i>12 shapes</span>
                   </div>
-                  <a href="contact.html" class="btn btn--ghost btn--sm">
+                  <figcaption class="pl-caption">Surface / Paver blocks</figcaption>
+                </figure>
+              </div>
+              <div class="pl-info">
+                <div class="pl-info-top">
+                  <div>
+                    <p class="pg-kicker pg-kicker--gold">Category A</p>
+                    <h2 class="pl-name">Paver Blocks</h2>
+                  </div>
+                  <a href="contact.html" class="btn btn--ghost btn--sm pl-enquire">
                     <span>Enquire</span>
                     <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
                   </a>
                 </div>
-                <p class="cat-desc">Concrete paver blocks used to create durable paved surfaces in outdoor areas — for walkways, footpaths, driveways and parking areas.</p>
-                <ul class="cat-points">
-                  <li>Available thickness options: 60 mm and 80 mm</li>
-                  <li>12 shapes, with multiple colours subject to mould and production availability</li>
-                  <li>Sizes, specifications and current availability confirmed on enquiry</li>
+                <p class="pl-desc">Concrete paver blocks used to create durable paved surfaces in outdoor areas — for walkways, footpaths, driveways and parking areas.</p>
+                <ul class="pl-points">
+                  <li>Available thickness options: 60 mm and 80 mm.</li>
+                  <li>12 shapes, with multiple colours subject to mould and production availability.</li>
+                  <li>Sizes, specifications and current availability confirmed on enquiry.</li>
                 </ul>
-                <div class="chips">
+                <div class="chips pl-chips">
                   <span class="chip">I Shape</span>
                   <span class="chip">Zig-Zag</span>
                   <span class="chip">Uni Paver</span>
@@ -189,105 +207,135 @@
                   <span class="chip">Rectangle</span>
                   <span class="chip">Curve</span>
                   <span class="chip">Fan Shape</span>
-                  <span class="chip">60 / 80 mm</span>
+                </div>
+                <div class="pl-spec-line">
+                  <span><strong>Thickness</strong> 60 / 80 mm</span>
+                  <span><strong>Profiles</strong> 12 shapes</span>
+                  <span><strong>Use</strong> Outdoor paved surfaces</span>
                 </div>
               </div>
             </article>
 
-            <article class="cat-panel" id="cat-panel-b" role="tabpanel" aria-labelledby="cat-tab-b" data-cat="b" hidden>
-              <figure class="cat-figure">
-                <img src="assets/img/fly-ash-bricks.jpg" alt="R&amp;S Bricks fly ash bricks stacked in front of a wall of bricks" width="1536" height="1024" loading="lazy" decoding="async">
-                <span class="tag tag--tl">Collection B</span>
-                <span class="tag tag--br"><i class="dot dot--gold" aria-hidden="true"></i>01 product line</span>
-              </figure>
-              <div class="cat-info">
-                <div class="cat-info-head">
-                  <div>
-                    <p class="eyebrow">Category B</p>
-                    <h3 class="cat-title">Fly Ash Bricks</h3>
+            <article class="pl-panel" id="pl-panel-b" role="tabpanel" aria-labelledby="pl-tab-b" data-pl="b" hidden>
+              <div class="pl-panel-media">
+                <figure class="pl-figure">
+                  <div class="pl-figure-frame">
+                    <span class="pl-badge">B</span>
+                    <img src="assets/img/fly-ash-bricks.jpg" alt="Stacked gray fly ash bricks" width="1536" height="1024" loading="lazy" decoding="async">
+                    <span class="pl-tag"><i></i>01 product line</span>
                   </div>
-                  <a href="contact.html" class="btn btn--ghost btn--sm">
+                  <p class="pl-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Fly_Ash_Bricks.jpg" target="_blank" rel="noopener">Praveenvatsa / Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped, resized).</p>
+                  <figcaption class="pl-caption">Masonry / Fly ash bricks</figcaption>
+                </figure>
+              </div>
+              <div class="pl-info">
+                <div class="pl-info-top">
+                  <div>
+                    <p class="pg-kicker pg-kicker--gold">Category B</p>
+                    <h2 class="pl-name">Fly Ash Bricks</h2>
+                  </div>
+                  <a href="contact.html" class="btn btn--ghost btn--sm pl-enquire">
                     <span>Enquire</span>
                     <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
                   </a>
                 </div>
-                <p class="cat-desc">Fly ash bricks are masonry units made using fly ash and other binding and aggregate materials — for building and masonry work.</p>
-                <ul class="cat-points">
-                  <li>For building and masonry work</li>
-                  <li>Consistent dimensions for neat laying</li>
-                  <li>Size, strength and test details confirmed for the required application</li>
+                <p class="pl-desc">Fly ash bricks are masonry units made using fly ash and other binding and aggregate materials — for building and masonry work.</p>
+                <ul class="pl-points">
+                  <li>For building and masonry work.</li>
+                  <li>Consistent dimensions for neat laying.</li>
+                  <li>Size, strength and test details confirmed for the required application.</li>
                 </ul>
-                <div class="chips">
+                <div class="chips pl-chips">
                   <span class="chip">Masonry walls</span>
                   <span class="chip">General building work</span>
                   <span class="chip">Consistent dimensions</span>
-                  <span class="chip">Eco-friendly</span>
+                  <span class="chip">Fly ash based</span>
+                </div>
+                <div class="pl-spec-line">
+                  <span><strong>Use</strong> Masonry &amp; building work</span>
+                  <span><strong>Details</strong> Size &amp; strength confirmed on enquiry</span>
                 </div>
               </div>
             </article>
 
-            <article class="cat-panel" id="cat-panel-c" role="tabpanel" aria-labelledby="cat-tab-c" data-cat="c" hidden>
-              <figure class="cat-figure">
-                <img src="assets/img/solid-blocks.jpg" alt="R&amp;S Bricks solid concrete blocks stacked in front of a block wall" width="1536" height="1024" loading="lazy" decoding="async">
-                <span class="tag tag--tl">Collection C</span>
-                <span class="tag tag--br"><i class="dot dot--gold" aria-hidden="true"></i>01 product line</span>
-              </figure>
-              <div class="cat-info">
-                <div class="cat-info-head">
-                  <div>
-                    <p class="eyebrow">Category C</p>
-                    <h3 class="cat-title">Solid Concrete Blocks</h3>
+            <article class="pl-panel" id="pl-panel-c" role="tabpanel" aria-labelledby="pl-tab-c" data-pl="c" hidden>
+              <div class="pl-panel-media">
+                <figure class="pl-figure">
+                  <div class="pl-figure-frame">
+                    <span class="pl-badge">C</span>
+                    <img src="assets/img/solid-blocks.jpg" alt="Solid concrete blocks stacked in rows" width="1536" height="1024" loading="lazy" decoding="async">
+                    <span class="pl-tag"><i></i>01 product line</span>
                   </div>
-                  <a href="contact.html" class="btn btn--ghost btn--sm">
+                  <figcaption class="pl-caption">Masonry / Solid concrete blocks</figcaption>
+                </figure>
+              </div>
+              <div class="pl-info">
+                <div class="pl-info-top">
+                  <div>
+                    <p class="pg-kicker pg-kicker--gold">Category C</p>
+                    <h2 class="pl-name">Solid Concrete Blocks</h2>
+                  </div>
+                  <a href="contact.html" class="btn btn--ghost btn--sm pl-enquire">
                     <span>Enquire</span>
                     <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
                   </a>
                 </div>
-                <p class="cat-desc">Solid concrete blocks are dense masonry units used in construction where the specified block type is suitable — for masonry and wall construction as per project design.</p>
-                <ul class="cat-points">
-                  <li>For masonry and wall construction as per project design</li>
-                  <li>Block dimensions and strength requirement confirmed before ordering</li>
-                  <li>Suitable application to be checked by the project engineer</li>
+                <p class="pl-desc">Solid concrete blocks are dense masonry units used in construction where the specified block type is suitable — for masonry and wall construction as per project design.</p>
+                <ul class="pl-points">
+                  <li>For masonry and wall construction as per project design.</li>
+                  <li>Block dimensions and strength requirement confirmed before ordering.</li>
+                  <li>Suitable application to be checked by the project engineer.</li>
                 </ul>
-                <div class="chips">
-                  <span class="chip">High strength</span>
-                  <span class="chip">Durable</span>
-                  <span class="chip">Low water absorption</span>
+                <div class="chips pl-chips">
+                  <span class="chip">Dense units</span>
                   <span class="chip">Masonry &amp; walls</span>
-                  <span class="chip">Eco-friendly</span>
+                  <span class="chip">Project-spec checks</span>
+                  <span class="chip">Durable</span>
+                </div>
+                <div class="pl-spec-line">
+                  <span><strong>Use</strong> Masonry &amp; wall construction</span>
+                  <span><strong>Details</strong> Dimensions &amp; strength confirmed on enquiry</span>
                 </div>
               </div>
             </article>
 
-            <article class="cat-panel" id="cat-panel-d" role="tabpanel" aria-labelledby="cat-tab-d" data-cat="d" hidden>
-              <figure class="cat-figure">
-                <img src="assets/img/hollow-blocks.jpg" alt="R&amp;S Bricks hollow concrete blocks with cavities, stacked in front of a block wall" width="1536" height="1024" loading="lazy" decoding="async">
-                <span class="tag tag--tl">Collection D</span>
-                <span class="tag tag--br"><i class="dot dot--gold" aria-hidden="true"></i>01 product line</span>
-              </figure>
-              <div class="cat-info">
-                <div class="cat-info-head">
-                  <div>
-                    <p class="eyebrow">Category D</p>
-                    <h3 class="cat-title">Hollow Concrete Blocks</h3>
+            <article class="pl-panel" id="pl-panel-d" role="tabpanel" aria-labelledby="pl-tab-d" data-pl="d" hidden>
+              <div class="pl-panel-media">
+                <figure class="pl-figure">
+                  <div class="pl-figure-frame">
+                    <span class="pl-badge">D</span>
+                    <img src="assets/img/hollow-blocks.jpg" alt="Stacked hollow concrete blocks showing their cavities" width="1536" height="1024" loading="lazy" decoding="async">
+                    <span class="pl-tag"><i></i>01 product line</span>
                   </div>
-                  <a href="contact.html" class="btn btn--ghost btn--sm">
+                  <figcaption class="pl-caption">Walling / Hollow concrete blocks</figcaption>
+                </figure>
+              </div>
+              <div class="pl-info">
+                <div class="pl-info-top">
+                  <div>
+                    <p class="pg-kicker pg-kicker--gold">Category D</p>
+                    <h2 class="pl-name">Hollow Concrete Blocks</h2>
+                  </div>
+                  <a href="contact.html" class="btn btn--ghost btn--sm pl-enquire">
                     <span>Enquire</span>
                     <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
                   </a>
                 </div>
-                <p class="cat-desc">Hollow concrete blocks contain cavities that reduce unit weight compared with a comparable solid block — used for walling and partition applications as specified.</p>
-                <ul class="cat-points">
-                  <li>Used for walling and partition applications as specified</li>
-                  <li>Cavity layout and dimensions vary by block design</li>
-                  <li>Dimensions, strength and intended use confirmed before ordering</li>
+                <p class="pl-desc">Hollow concrete blocks contain cavities that reduce unit weight compared with a comparable solid block — used for walling and partition applications as specified.</p>
+                <ul class="pl-points">
+                  <li>Used for walling and partition applications as specified.</li>
+                  <li>Cavity layout and dimensions vary by block design.</li>
+                  <li>Dimensions, strength and intended use confirmed before ordering.</li>
                 </ul>
-                <div class="chips">
-                  <span class="chip">Lightweight design</span>
-                  <span class="chip">High strength</span>
-                  <span class="chip">Water absorption</span>
-                  <span class="chip">Eco-friendly</span>
+                <div class="chips pl-chips">
                   <span class="chip">Walling &amp; partitions</span>
+                  <span class="chip">Cavity design</span>
+                  <span class="chip">Lower unit weight</span>
+                  <span class="chip">As specified</span>
+                </div>
+                <div class="pl-spec-line">
+                  <span><strong>Use</strong> Walling &amp; partitions</span>
+                  <span><strong>Details</strong> Dimensions &amp; strength confirmed on enquiry</span>
                 </div>
               </div>
             </article>
@@ -296,31 +344,91 @@
       </div>
     </section>
 
-    <section class="cta-band" aria-labelledby="cta-title">
-      <div class="container">
-        <p class="eyebrow eyebrow--gold reveal">Start a requirement</p>
-        <div class="cta-grid">
-          <h2 class="display reveal" id="cta-title">Ready to pave<br><span class="cta-serif">what's next?</span></h2>
-          <div class="cta-side reveal" style="--d:.1s">
-            <p>Tell us the area, the application and the quantity. We'll help pick the right paver, thickness and laying plan.</p>
-            <div class="cta-actions">
+    <section class="pl-index">
+      <div class="pg-shell">
+        <div class="pl-index-head pg-reveal">
+          <div>
+            <p class="pg-kicker">Product index</p>
+            <h2 class="pg-title">The range <em>at a glance.</em></h2>
+          </div>
+          <p>Four collections and fifteen product lines — one supply point for pavers, bricks and blocks.</p>
+        </div>
+        <div class="pl-index-table pg-reveal">
+          <div class="pl-index-labels" aria-hidden="true">
+            <span>Ref</span>
+            <span>Collection</span>
+            <span>Typical use</span>
+            <span>Explore</span>
+          </div>
+          <article class="pl-index-row">
+            <span class="pl-index-key">A</span>
+            <div class="pl-index-name">
+              <strong>Paver Blocks</strong>
+              <span>12 shapes / 60–80 mm</span>
+            </div>
+            <p class="pl-index-use">Driveways, walkways, parking bays, plazas and landscaped surfaces.</p>
+            <a href="#catalogue" class="pg-link" data-pl-jump="a">
+              <span>View range</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </article>
+          <article class="pl-index-row">
+            <span class="pl-index-key">B</span>
+            <div class="pl-index-name">
+              <strong>Fly Ash Bricks</strong>
+              <span>01 product line</span>
+            </div>
+            <p class="pl-index-use">Masonry walls and general building work.</p>
+            <a href="#catalogue" class="pg-link" data-pl-jump="b">
+              <span>View range</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </article>
+          <article class="pl-index-row">
+            <span class="pl-index-key">C</span>
+            <div class="pl-index-name">
+              <strong>Solid Concrete Blocks</strong>
+              <span>01 product line</span>
+            </div>
+            <p class="pl-index-use">Masonry and wall construction as specified by the project design.</p>
+            <a href="#catalogue" class="pg-link" data-pl-jump="c">
+              <span>View range</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </article>
+          <article class="pl-index-row">
+            <span class="pl-index-key">D</span>
+            <div class="pl-index-name">
+              <strong>Hollow Concrete Blocks</strong>
+              <span>01 product line</span>
+            </div>
+            <p class="pl-index-use">Walling and partition applications as specified.</p>
+            <a href="#catalogue" class="pg-link" data-pl-jump="d">
+              <span>View range</span>
+              <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pl-outro pg-dark">
+      <div class="pg-shell">
+        <div class="pl-outro-grid">
+          <div class="pg-reveal">
+            <p class="pg-kicker pg-kicker--gold">Start a requirement</p>
+            <h2 class="pg-title">Find the right block <em>for the job.</em></h2>
+          </div>
+          <div class="pl-outro-side pg-reveal" style="--d:.08s">
+            <p>Tell us the area, the application and the quantity. We&rsquo;ll help match the product, thickness and laying plan.</p>
+            <div class="pg-actions">
               <a href="contact.html" class="btn btn--light">
                 <span>Request a Quote</span>
                 <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg>
               </a>
-              <a href="tel:+918452876623" class="btn btn--outline-light">
-                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>Call the Team</span>
-              </a>
+              <a href="tel:+918452876623" class="btn btn--outline-light">Call the Team</a>
             </div>
           </div>
-        </div>
-        <div class="cta-foot reveal">
-          <span>Paver blocks · Fly ash bricks · Concrete blocks · Laying</span>
-          <span class="cta-foot-r">
-            <a href="tel:+918452876623">+91 84528 76623</a>
-            <a href="mailto:rsbricksmanufacturing@gmail.com">rsbricksmanufacturing@gmail.com</a>
-          </span>
         </div>
       </div>
     </section>
@@ -416,5 +524,6 @@
   </a>
 
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/pages.js"></script>
 </body>
 </html>
