@@ -30,63 +30,6 @@
     }
   }
 
-  var productTabs = all('.pl-tab');
-  var productPanels = all('.pl-panel');
-
-  function selectProduct(key) {
-    productTabs.forEach(function (tab) {
-      var on = tab.dataset.pl === key;
-      tab.classList.toggle('is-active', on);
-      tab.setAttribute('aria-selected', on ? 'true' : 'false');
-      tab.tabIndex = on ? 0 : -1;
-    });
-    productPanels.forEach(function (panel) {
-      var on = panel.dataset.pl === key;
-      panel.classList.toggle('is-active', on);
-      panel.hidden = !on;
-    });
-  }
-
-  if (productTabs.length && productPanels.length) {
-    productTabs.forEach(function (tab, i) {
-      tab.addEventListener('click', function () { selectProduct(tab.dataset.pl); });
-      tab.addEventListener('pointerenter', function (e) {
-        if (e.pointerType === 'touch') return;
-        selectProduct(tab.dataset.pl);
-      });
-      tab.addEventListener('keydown', function (e) {
-        var next = null;
-        if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % productTabs.length;
-        else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (i - 1 + productTabs.length) % productTabs.length;
-        else if (e.key === 'Home') next = 0;
-        else if (e.key === 'End') next = productTabs.length - 1;
-        if (next === null) return;
-        e.preventDefault();
-        productTabs[next].focus();
-        selectProduct(productTabs[next].dataset.pl);
-      });
-    });
-  }
-
-  var productJumps = all('[data-pl-jump]');
-  if (productTabs.length && productJumps.length) {
-    productJumps.forEach(function (link) {
-      link.addEventListener('click', function (e) {
-        var key = link.dataset.plJump;
-        if (!key) return;
-        e.preventDefault();
-        selectProduct(key);
-        var library = document.getElementById('catalogue');
-        if (library) {
-          library.scrollIntoView({
-            behavior: prefersReduced() ? 'auto' : 'smooth',
-            block: 'start'
-          });
-        }
-      });
-    });
-  }
-
   var appTabs = all('.ap-tab');
   var appPanels = all('.ap-panel');
 

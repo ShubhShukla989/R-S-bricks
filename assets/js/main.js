@@ -235,7 +235,7 @@
     a: {
       eyebrow: 'Layer A — Surface',
       title: 'Paver Block',
-      desc: 'The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Paver blocks are available in 60 mm and 80 mm thickness.'
+      desc: 'The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness.'
     },
     b: {
       eyebrow: 'Layer B — Setting',

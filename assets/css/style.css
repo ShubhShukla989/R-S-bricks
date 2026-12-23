@@ -743,7 +743,7 @@ body.menu-open { overflow: hidden; }
   margin: clamp(44px, 5vw, 72px) 0 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--line-strong);
 }
 .stats li {
@@ -947,6 +947,8 @@ body.menu-open { overflow: hidden; }
     linear-gradient(180deg, rgba(13, 26, 21, .42) 0%, rgba(13, 26, 21, .16) 38%, rgba(13, 26, 21, .92) 100%);
 }
 .app-card:hover .app-media img { transform: scale(1.04); }
+.app-media--cutout { background: #fff; }
+.app-media--cutout img { object-fit: contain; padding: 30px 10px 64px; }
 .app-num {
   position: absolute;
   top: 16px;

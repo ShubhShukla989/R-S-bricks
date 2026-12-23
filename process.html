@@ -152,7 +152,6 @@
                     <span class="pr-slab-name">Paver block</span>
                     <span class="pr-slab-sub">Surface layer</span>
                   </span>
-                  <span class="pr-slab-meta">60&ndash;80 mm</span>
                 </button>
                 <button class="pr-slab pr-slab--b" type="button" data-pr-layer="b" aria-pressed="false" aria-label="Layer B: Bedding sand, setting layer">
                   <span class="pr-slab-key">B</span>
@@ -160,7 +159,6 @@
                     <span class="pr-slab-name">Bedding sand</span>
                     <span class="pr-slab-sub">Setting layer</span>
                   </span>
-                  <span class="pr-slab-meta">~40 mm</span>
                 </button>
                 <button class="pr-slab pr-slab--c" type="button" data-pr-layer="c" aria-pressed="false" aria-label="Layer C: Base course, load layer">
                   <span class="pr-slab-key">C</span>
@@ -168,7 +166,6 @@
                     <span class="pr-slab-name">Base course</span>
                     <span class="pr-slab-sub">Load layer</span>
                   </span>
-                  <span class="pr-slab-meta">100&ndash;150 mm</span>
                 </button>
                 <button class="pr-slab pr-slab--d" type="button" data-pr-layer="d" aria-pressed="false" aria-label="Layer D: Subgrade, ground layer">
                   <span class="pr-slab-key">D</span>
@@ -193,19 +190,19 @@
               <span>R&amp;S / Build-up</span>
             </div>
             <div class="pr-tabs" role="tablist" aria-label="Build-up layers">
-              <button class="pr-tab is-active" id="pr-tab-a" type="button" role="tab" aria-selected="true" aria-controls="pr-readout" data-pr-layer="a" data-pr-kicker="Layer A" data-pr-thickness="60–80" data-pr-unit="mm" data-pr-title="Paver Block" data-pr-desc="The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Available in 60 mm and 80 mm thickness." data-pr-role="Surface layer" tabindex="0">
+              <button class="pr-tab is-active" id="pr-tab-a" type="button" role="tab" aria-selected="true" aria-controls="pr-readout" data-pr-layer="a" data-pr-kicker="Layer A" data-pr-title="Paver Block" data-pr-desc="The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness." data-pr-role="Surface layer" tabindex="0">
                 <span class="pr-tab-key">A</span>
                 <span class="pr-tab-text">Paver<small>Surface</small></span>
               </button>
-              <button class="pr-tab" id="pr-tab-b" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="b" data-pr-kicker="Layer B" data-pr-thickness="~40" data-pr-unit="mm" data-pr-title="Bedding Sand" data-pr-desc="A screeded sand bedding layer that levels the base and lets the pavers seat evenly. Actual depth depends on the design and site conditions." data-pr-role="Setting layer" tabindex="-1">
+              <button class="pr-tab" id="pr-tab-b" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="b" data-pr-kicker="Layer B" data-pr-title="Bedding Sand" data-pr-desc="A screeded sand bedding layer that levels the base and lets the pavers seat evenly. Actual depth depends on the design and site conditions." data-pr-role="Setting layer" tabindex="-1">
                 <span class="pr-tab-key">B</span>
                 <span class="pr-tab-text">Bedding<small>Setting</small></span>
               </button>
-              <button class="pr-tab" id="pr-tab-c" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="c" data-pr-kicker="Layer C" data-pr-thickness="100–150" data-pr-unit="mm" data-pr-title="Base Course" data-pr-desc="A compacted granular base that spreads load and supports the bedding layer. Thickness and material depend on traffic, soil and design." data-pr-role="Load layer" tabindex="-1">
+              <button class="pr-tab" id="pr-tab-c" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="c" data-pr-kicker="Layer C" data-pr-title="Base Course" data-pr-desc="A compacted granular base that spreads load and supports the bedding layer. Thickness and material depend on traffic, soil and design." data-pr-role="Load layer" tabindex="-1">
                 <span class="pr-tab-key">C</span>
                 <span class="pr-tab-text">Base<small>Load</small></span>
               </button>
-              <button class="pr-tab" id="pr-tab-d" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="d" data-pr-kicker="Layer D" data-pr-thickness="Compacted" data-pr-unit="in situ" data-pr-title="Subgrade" data-pr-desc="The prepared ground beneath the build-up. It must be stable, drained and compacted so the layers above can perform as designed." data-pr-role="Ground layer" tabindex="-1">
+              <button class="pr-tab" id="pr-tab-d" type="button" role="tab" aria-selected="false" aria-controls="pr-readout" data-pr-layer="d" data-pr-kicker="Layer D" data-pr-title="Subgrade" data-pr-desc="The prepared ground beneath the build-up. It must be stable, drained and compacted so the layers above can perform as designed." data-pr-role="Ground layer" tabindex="-1">
                 <span class="pr-tab-key">D</span>
                 <span class="pr-tab-text">Subgrade<small>Ground</small></span>
               </button>
@@ -214,13 +211,9 @@
             <div class="pr-readout" id="pr-readout" role="tabpanel" aria-labelledby="pr-tab-a" tabindex="0">
               <div class="pr-readout-top">
                 <p class="pg-kicker" id="pr-readout-kicker">Layer A</p>
-                <span class="pr-thickness">
-                  <span id="pr-readout-thickness">60–80</span>
-                  <small><span id="pr-readout-unit">mm</span></small>
-                </span>
               </div>
               <h3 id="pr-readout-title">Paver Block</h3>
-              <p id="pr-readout-desc">The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness. Available in 60 mm and 80 mm thickness.</p>
+              <p id="pr-readout-desc">The visible, load-bearing layer — vibro-compacted paver blocks chosen in shape, colour and thickness.</p>
               <span class="pr-readout-role" id="pr-readout-role">Surface layer</span>
             </div>
             <p class="pr-disclaimer">Illustrative build-up only. Actual layer thickness and specification depend on site soil, load, drainage and design.</p>
