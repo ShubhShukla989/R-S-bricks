@@ -318,36 +318,6 @@
     hoverSelect(group, group.dataset.layer);
   });
 
-  /* ---------------- "Watch Video" film modal ---------------- */
-  var filmOpen = $('#film-open');
-  var filmDialog = $('#film-dialog');
-  var filmClose = $('#film-close');
-
-  function closeFilm() {
-    if (!filmDialog) return;
-    if (typeof filmDialog.close === 'function') filmDialog.close();
-    else filmDialog.removeAttribute('open');
-  }
-
-  if (filmOpen && filmDialog) {
-    filmOpen.addEventListener('click', function () {
-      if (typeof filmDialog.showModal === 'function') {
-        filmDialog.showModal();
-        document.body.classList.add('film-open');
-      } else {
-        filmDialog.setAttribute('open', '');
-      }
-    });
-    if (filmClose) filmClose.addEventListener('click', closeFilm);
-    filmDialog.addEventListener('click', function (e) {
-      if (e.target === filmDialog) closeFilm();
-    });
-    filmDialog.addEventListener('close', function () {
-      document.body.classList.remove('film-open');
-      filmOpen.focus();
-    });
-  }
-
   /* ---------------- enquiry form -> WhatsApp ---------------- */
   var form = $('#enquiry-form');
   var statusEl = $('#form-status');
